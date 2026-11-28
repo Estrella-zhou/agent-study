@@ -1,0 +1,9 @@
+﻿key.txt
+agent_history.json
+react_history.json
+.venv/
+__pycache__/
+*.pyc
+.idea/
+*错题本.md
+agent日志.md
